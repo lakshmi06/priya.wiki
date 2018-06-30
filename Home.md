@@ -1,8 +1,7 @@
-Welcome to the priya wiki!
 <!Doctype html>
 <html>
 <head>
-<title>First Page</title>
+<title> First Page </title>
 </head>
 <body>
 <h1> priyanka </h1>
